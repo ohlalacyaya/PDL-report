@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "check_id": "published_artifact_freshness",
+  "run_date": "2026-12-11",
+  "observe_date": "2026-12-10",
+  "diagnosis_id": "75dc2a455dc2b9e9",
+  "local_html": "/Users/ohlala/Documents/线上现金贷/reports/daily/2026-12-10/统一经营分析入口_2026-12-10.html",
+  "local_html_sha256": "ffc66c3f6a430d32534e6d0736168b04783c6b50f78b190871eb7f50e761dc4c",
+  "packaged_html": "/Users/ohlala/Documents/线上现金贷/github_pages_export/business_report_2026-12-10.html",
+  "packaged_html_sha256": "ffc66c3f6a430d32534e6d0736168b04783c6b50f78b190871eb7f50e761dc4c",
+  "snapshot_storage": "CONTENT_ADDRESSED_HTML_V1"
+}
